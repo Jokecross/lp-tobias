@@ -127,8 +127,7 @@ function enregistrerLead(lead){
   if (CREATEUR.photo){
     var im = new Image(); im.src = CREATEUR.photo; im.alt = CREATEUR.nom; im.loading = 'lazy'; im.decoding = 'async';
     var ph = $('#photo'); ph.innerHTML = ''; ph.appendChild(im);
-    var mini = new Image(); mini.src = CREATEUR.photo; mini.alt = '';
-    var signe = $('#signe'); signe.innerHTML = ''; signe.appendChild(mini);
+    /* Le rond du haut garde son propre cadrage serré (img/tobias-rond.jpg). */
   }
 
   /* ---------------- Apparitions au défilement ---------------- */
@@ -225,15 +224,39 @@ function enregistrerLead(lead){
   /* ---------------- Barre fixe (téléphone) ----------------
      Visible une fois le bouton du haut dépassé, cachée quand le
      formulaire est à l'écran. */
-  var barre = $('#barre'), repere = $('#actionHaut'), blocForm = $('#formulaire'), attente = false;
+  var barre = $('#barre'), repere = $('#actionHaut'), fenetre = $('#fenetre'), attente = false;
   function majBarre(){
     attente = false;
-    var h = window.innerHeight, f = blocForm.getBoundingClientRect();
     var passe = repere.getBoundingClientRect().bottom < 0;
-    barre.classList.toggle('visible', passe && !(f.top < h && f.bottom > 0));
+    barre.classList.toggle('visible', passe && !fenetre.classList.contains('ouverte'));
   }
   window.addEventListener('scroll', function(){ if (!attente){ attente = true; requestAnimationFrame(majBarre); } }, { passive: true });
   window.addEventListener('resize', majBarre);
+
+  /* ---------------- Le formulaire en fenêtre ----------------
+     Tous les liens #formulaire l'ouvrent par-dessus la page, sans la
+     faire défiler. Fermeture : croix, clic à côté, touche Échap. */
+  var avantFenetre = null;
+  function ouvrirFenetre(){
+    avantFenetre = document.activeElement;
+    fenetre.classList.add('ouverte'); fenetre.setAttribute('aria-hidden', 'false');
+    document.documentElement.style.overflow = 'hidden';
+    majBarre();
+    setTimeout(function(){ var c = $('#firstName'); if (c && window.innerWidth > 760) c.focus(); }, 60);
+  }
+  function fermerFenetre(){
+    fenetre.classList.remove('ouverte'); fenetre.setAttribute('aria-hidden', 'true');
+    document.documentElement.style.overflow = '';
+    majBarre();
+    if (avantFenetre && avantFenetre.focus) avantFenetre.focus();
+  }
+  document.addEventListener('click', function(e){
+    var lien = e.target.closest ? e.target.closest('a[href="#formulaire"]') : null;
+    if (lien){ e.preventDefault(); ouvrirFenetre(); return; }
+    if (e.target === fenetre || (e.target.closest && e.target.closest('#fermer'))) fermerFenetre();
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && fenetre.classList.contains('ouverte')) fermerFenetre(); });
+  if (location.hash === '#formulaire'){ history.replaceState(null, '', location.pathname + location.search); ouvrirFenetre(); }
   majBarre();
 
   /* ---------------- Formulaire ---------------- */

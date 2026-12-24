@@ -28,7 +28,7 @@
 
 <!-- HÉROS : profil, pastille, grand titre, vidéo, bouton (construction de la page Sirius) -->
 <header class="w hero hero-s" id="haut">
-  <div class="profil rv"><span class="signe" id="signe"><img src="img/logo-180.png" alt="" width="54" height="54"></span><div><b data-nom>Tobias</b><span>NoFace IA Academy · sites et apps avec l’IA</span></div></div>
+  <div class="profil rv"><span class="signe" id="signe"><img src="img/tobias-rond.jpg" alt="" width="60" height="60"></span><div><b data-nom>Tobias</b><span>NoFace IA Academy · sites et apps avec l’IA</span></div></div>
   <div class="rv"><p class="badge-s"><span>Offert</span>Formation IA</p></div>
   <h1 class="rv">Crée un site <br class="tel">ou une app <br class="ordi">en <br class="tel"><span class="pa">moins de 30&nbsp;minutes.</span> <br>Sans savoir coder.</h1>
   <p class="sous rv">Puis démarche les commerces autour de toi et vends-leur ce service 300 à 600&nbsp;€. Je te montre comment, étape par étape.</p>
@@ -206,7 +206,7 @@
 </div>
 </section>
 
-<!-- COMMENT ÇA SE PASSE + FORMULAIRE -->
+<!-- COMMENT ÇA SE PASSE -->
 <section id="inscription">
 <div class="w">
   <div class="centre"><div class="sur rv">Comment ça se passe</div>
@@ -217,36 +217,7 @@
     <div class="etape rv"><span class="num">03</span><h3>Ton premier site</h3><p>Tu reçois ton accès et tu crées ton premier site.</p></div>
   </div>
 
-  <div class="form-carte rv" id="formulaire">
-    <span class="marque-c"><i></i><span data-nom>Tobias</span></span>
-    <p class="f-sur">Formation offerte</p>
-    <h3 class="f-titre d">Accéder <span class="i">dès maintenant.</span></h3>
-    <p class="f-texte">Remplis tes infos&nbsp;: on t’appelle dans les 10&nbsp;minutes.</p>
-    <form class="formulaire" id="form" novalidate>
-      <div class="grille-2">
-        <div class="champ"><label for="firstName">Prénom</label><input type="text" id="firstName" name="firstName" placeholder="Ton prénom" autocomplete="given-name" maxlength="80" required><div class="erreur">Indique ton prénom</div></div>
-        <div class="champ"><label for="lastName">Nom</label><input type="text" id="lastName" name="lastName" placeholder="Ton nom" autocomplete="family-name" maxlength="80" required><div class="erreur">Indique ton nom</div></div>
-      </div>
-      <div class="champ"><label for="phone">Téléphone</label>
-        <div class="tel"><select id="country" aria-label="Indicatif du pays"></select><input type="tel" id="phone" name="phone" placeholder="6 12 34 56 78" autocomplete="tel-national" inputmode="tel" maxlength="20" required></div>
-        <div class="aide" id="telApercu" aria-live="polite"></div><div class="erreur">Indique un numéro valide</div></div>
-      <div class="champ"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="ton@email.com" autocomplete="email" inputmode="email" maxlength="160" required><div class="erreur">Indique une adresse e-mail valide</div></div>
-      <div class="champ" id="champNiveau"><fieldset class="niveaux"><legend>Où en es-tu&nbsp;?</legend>
-        <div class="niveaux-liste">
-          <label class="niveau"><input type="radio" name="niveau" value="Je débute"><span>Je débute</span></label>
-          <label class="niveau"><input type="radio" name="niveau" value="J'ai déjà créé un site"><span>J’ai déjà créé un site</span></label>
-          <label class="niveau"><input type="radio" name="niveau" value="Je vends déjà des services"><span>Je vends déjà des services</span></label>
-        </div></fieldset><div class="erreur">Choisis ta situation</div></div>
-      <div class="champ"><label for="pays">Ton pays</label><select id="pays" name="pays" required><option value="" disabled selected>Choisis ton pays</option></select><div class="erreur">Choisis ton pays</div></div>
-      <div class="champ"><label class="case"><input type="checkbox" id="consentAppel"><span>J’accepte d’être appelé par l’équipe de <span data-nom>Tobias</span>. Les appels peuvent être enregistrés. <a href="legal.html#confidentialite" data-lien="confidentialite" target="_blank" rel="noopener">Politique de confidentialité</a></span></label><div class="erreur">Coche la case pour qu’on puisse t’appeler</div></div>
-      <button type="submit" class="envoyer" id="envoyer"><span>Accéder dès maintenant</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <p class="f-erreur" id="erreur" role="alert" hidden></p>
-      <p class="f-risque">Aucun revenu n’est garanti&nbsp;: ce que tu gagnes dépend de ton travail.</p>
-      <input type="hidden" id="h_ref"><input type="hidden" id="h_utm_source"><input type="hidden" id="h_utm_medium">
-      <input type="hidden" id="h_utm_campaign"><input type="hidden" id="h_utm_content"><input type="hidden" id="h_utm_term">
-      <div class="leurre" aria-hidden="true"><label for="company">Société</label><input type="text" id="company" name="company" tabindex="-1" autocomplete="off"></div>
-    </form>
-  </div>
+
 </div>
 </section>
 
@@ -291,6 +262,41 @@
   <nav><a href="legal.html#mentions" data-lien="mentions">Mentions légales</a><a href="legal.html#cgv" data-lien="cgv">CGV</a><a href="legal.html#confidentialite" data-lien="confidentialite">Confidentialité</a></nav>
 </footer>
 </div>
+</div>
+
+<!-- LE FORMULAIRE, en fenêtre : ouvert par tous les boutons « Accéder dès maintenant » -->
+<div class="fenetre" id="fenetre" aria-hidden="true">
+  <div class="form-carte" id="formulaire" role="dialog" aria-modal="true" aria-labelledby="fTitre">
+    <button type="button" class="fermer" id="fermer" aria-label="Fermer">✕</button>
+    <span class="marque-c"><i></i><span data-nom>Tobias</span></span>
+    <p class="f-sur">Formation offerte</p>
+    <h3 class="f-titre d" id="fTitre">Accéder <span class="i">dès maintenant.</span></h3>
+    <p class="f-texte">Remplis tes infos&nbsp;: on t’appelle dans les 10&nbsp;minutes.</p>
+    <form class="formulaire" id="form" novalidate>
+      <div class="grille-2">
+        <div class="champ"><label for="firstName">Prénom</label><input type="text" id="firstName" name="firstName" placeholder="Ton prénom" autocomplete="given-name" maxlength="80" required><div class="erreur">Indique ton prénom</div></div>
+        <div class="champ"><label for="lastName">Nom</label><input type="text" id="lastName" name="lastName" placeholder="Ton nom" autocomplete="family-name" maxlength="80" required><div class="erreur">Indique ton nom</div></div>
+      </div>
+      <div class="champ"><label for="phone">Téléphone</label>
+        <div class="tel"><select id="country" aria-label="Indicatif du pays"></select><input type="tel" id="phone" name="phone" placeholder="6 12 34 56 78" autocomplete="tel-national" inputmode="tel" maxlength="20" required></div>
+        <div class="aide" id="telApercu" aria-live="polite"></div><div class="erreur">Indique un numéro valide</div></div>
+      <div class="champ"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="ton@email.com" autocomplete="email" inputmode="email" maxlength="160" required><div class="erreur">Indique une adresse e-mail valide</div></div>
+      <div class="champ" id="champNiveau"><fieldset class="niveaux"><legend>Où en es-tu&nbsp;?</legend>
+        <div class="niveaux-liste">
+          <label class="niveau"><input type="radio" name="niveau" value="Je débute"><span>Je débute</span></label>
+          <label class="niveau"><input type="radio" name="niveau" value="J'ai déjà créé un site"><span>J’ai déjà créé un site</span></label>
+          <label class="niveau"><input type="radio" name="niveau" value="Je vends déjà des services"><span>Je vends déjà des services</span></label>
+        </div></fieldset><div class="erreur">Choisis ta situation</div></div>
+      <div class="champ"><label for="pays">Ton pays</label><select id="pays" name="pays" required><option value="" disabled selected>Choisis ton pays</option></select><div class="erreur">Choisis ton pays</div></div>
+      <div class="champ"><label class="case"><input type="checkbox" id="consentAppel"><span>J’accepte d’être appelé par l’équipe de <span data-nom>Tobias</span>. Les appels peuvent être enregistrés. <a href="legal.html#confidentialite" data-lien="confidentialite" target="_blank" rel="noopener">Politique de confidentialité</a></span></label><div class="erreur">Coche la case pour qu’on puisse t’appeler</div></div>
+      <button type="submit" class="envoyer" id="envoyer"><span>Accéder dès maintenant</span> <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="f-erreur" id="erreur" role="alert" hidden></p>
+      <p class="f-risque">Aucun revenu n’est garanti&nbsp;: ce que tu gagnes dépend de ton travail.</p>
+      <input type="hidden" id="h_ref"><input type="hidden" id="h_utm_source"><input type="hidden" id="h_utm_medium">
+      <input type="hidden" id="h_utm_campaign"><input type="hidden" id="h_utm_content"><input type="hidden" id="h_utm_term">
+      <div class="leurre" aria-hidden="true"><label for="company">Société</label><input type="text" id="company" name="company" tabindex="-1" autocomplete="off"></div>
+    </form>
+  </div>
 </div>
 
 <!-- BARRE FIXE (téléphone) : visible après le bouton du haut, cachée sur le formulaire -->
