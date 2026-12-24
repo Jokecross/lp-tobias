@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>C’est bon, on t’appelle · NoFace IA Academy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0B0F14">
+<link rel="icon" type="image/png" href="img/logo-48.png">
+<link rel="preload" href="fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tobias.css">
+</head>
+<body class="m">
+<div class="page">
+
+<header class="entete"><a class="marque-c" href="index.html"><i></i><span data-nom>Tobias</span></a></header>
+
+<main class="w">
+  <div class="m-hero" role="status">
+    <div class="valide"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
+    <span class="pilule ok">Demande reçue</span>
+    <h1 class="d">Merci beaucoup. <span class="i">Garde ton téléphone à la main.</span></h1>
+    <p class="f-texte" id="texte">Dans les 10&nbsp;minutes qui suivent, un membre de mon équipe va t’appeler. Si le numéro est inconnu, réponds.</p>
+  </div>
+
+  <section>
+    <div class="m-tete"><div class="sur">La suite</div><h2 class="d">Trois étapes, <span class="i">tu en as fait une.</span></h2></div>
+    <div class="suite">
+      <div class="suite-c fait"><div class="suite-h"><b>01</b><span class="pilule ok">Fait</span></div><h3>Ta candidature</h3><p>Tu as rempli le formulaire.</p></div>
+      <div class="suite-c maintenant"><div class="suite-h"><b>02</b><span class="pilule attente">Maintenant</span></div><h3>L’appel</h3><p id="etape2">Un membre de mon équipe t’appelle dans les 10&nbsp;minutes qui suivent.</p></div>
+      <div class="suite-c"><div class="suite-h"><b>03</b></div><h3>Ton premier site</h3><p>Tu reçois ton accès et tu crées ton premier site.</p></div>
+    </div>
+  </section>
+</main>
+
+<div class="bas">
+<p class="avert">Aucun revenu n’est garanti. 300 à 600&nbsp;€, c’est le prix auquel tu peux vendre un site à un commerce&nbsp;: ce que tu gagnes dépend de ton travail et de ton démarchage. La formation est offerte&nbsp;; l’abonnement à l’IA est payant et se règle directement auprès de son éditeur.</p>
+<footer class="pied">
+  <b style="color:var(--encre);font-weight:600;letter-spacing:-.02em">NoFace IA Academy</b>
+  <span>© 2026 NoFace IA Academy</span>
+  <nav><a href="legal.html#mentions" data-lien="mentions">Mentions légales</a><a href="legal.html#cgv" data-lien="cgv">CGV</a><a href="legal.html#confidentialite" data-lien="confidentialite">Confidentialité</a></nav>
+</footer>
+</div>
+</div>
+
+<script src="reglages.js"></script>
+<script>
+  document.querySelectorAll('[data-nom]').forEach(function(el){ el.textContent = CREATEUR.nom; });
+  document.querySelectorAll('[data-lien]').forEach(function(a){ var u = LIENS[a.getAttribute('data-lien')]; if (u) a.href = u; });
+</script>
+</body>
+</html>
