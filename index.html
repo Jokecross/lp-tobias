@@ -26,6 +26,8 @@
 <body>
 <div class="page">
 
+<p class="bandeau">La formation ne restera pas offerte éternellement&nbsp;: profites-en tant que tu peux y accéder.</p>
+
 <!-- HÉROS : profil, pastille, grand titre, vidéo, bouton (construction de la page Sirius) -->
 <header class="w hero hero-s" id="haut">
   <div class="profil rv"><span class="signe" id="signe"><img src="img/tobias-rond.jpg" alt="" width="60" height="60"></span><div><b data-nom>Tobias</b><span>NoFace IA Academy · sites et apps avec l’IA</span></div></div>
@@ -36,7 +38,7 @@
   <div class="vsl-zone rv">
     <div class="vsl" id="vsl"><div class="vsl-in" id="vslIn">
       <button type="button" class="lire" id="vslLire" aria-label="Lire la vidéo de présentation"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></button>
-      <span class="vsl-attente" id="vslAttente">[À FOURNIR : vidéo de vente]</span>
+      <span class="vsl-attente" id="vslAttente"></span>
     </div></div>
   </div>
 
@@ -48,6 +50,12 @@
     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Sans savoir coder</li>
     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Un site en moins de 30&nbsp;minutes</li>
     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>Vendu 300 à 600&nbsp;€ à un commerce</li>
+  </ul>
+
+  <ul class="chiffres rv">
+    <li><b>30&nbsp;<i>min</i></b><span>pour créer ton premier site</span></li>
+    <li><b>300–600&nbsp;<i>€</i></b><span>le prix d’un site vendu à un commerce</span></li>
+    <li><b>20</b><span>modules vidéo, de ton offre à ton encaissement</span></li>
   </ul>
 </header>
 
@@ -101,33 +109,68 @@
 </div>
 </section>
 
-<!-- LE PROGRAMME -->
+<!-- CE QUE TU VENDS : trois offres, trois maquettes -->
+<section id="offres">
+<div class="w">
+  <div class="centre"><div class="sur rv">Ce que tu vends</div>
+  <h2 class="d rv">Trois offres simples, <span class="i">qu’un commerce comprend tout de suite.</span></h2>
+  <p class="chapo rv">Tu ne vends pas «&nbsp;un site&nbsp;». Tu vends des clients en plus, du temps gagné et des habitués qui reviennent.</p></div>
+  <div class="offres3">
+    <article class="o3 rv">
+      <div class="o3-vue"><div class="nav-m">
+        <div class="nav-b"><i></i><i></i><i></i><span>barbier-du-coin.fr</span></div>
+        <div class="nav-c">
+          <small>Barbier · Lyon 3<sup>e</sup></small><strong>Barbier du Coin</strong>
+          <em>★★★★★ <span>4,8 sur Google</span></em>
+          <div class="nav-btn">Prendre rendez-vous</div>
+          <ul><li>Coupe<b>22&nbsp;€</b></li><li>Barbe<b>15&nbsp;€</b></li><li>Coupe + barbe<b>32&nbsp;€</b></li></ul>
+        </div>
+      </div></div>
+      <span class="num">01</span><h3 class="d">Le site vitrine</h3>
+      <p>On le trouve enfin sur Google, avec ses horaires, ses tarifs et ses photos.</p>
+    </article>
+    <article class="o3 rv">
+      <div class="o3-vue"><div class="tel-m">
+        <small>Réserver</small><strong>Choisis ton créneau</strong>
+        <div class="tel-j"><span>Lun<b>12</b></span><span class="on">Mar<b>13</b></span><span>Mer<b>14</b></span><span>Jeu<b>15</b></span></div>
+        <div class="tel-h"><span>10:00</span><span class="on">10:30</span><span>11:00</span><span class="pris">11:30</span><span>14:00</span><span>14:30</span></div>
+        <div class="tel-btn">Confirmer · mardi 10:30</div>
+      </div></div>
+      <span class="num">02</span><h3 class="d">La réservation en ligne</h3>
+      <p>Ses clients réservent seuls, même la nuit. Lui ne décroche plus le téléphone.</p>
+    </article>
+    <article class="o3 rv">
+      <div class="o3-vue"><div class="tel-m">
+        <small>Carte de fidélité</small><strong>Encore 4 passages</strong>
+        <div class="tel-t"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        <div class="tel-qr"><svg viewBox="0 0 7 7" width="46" height="46" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 0h3v3H0zM4 0h3v3H4zM0 4h3v3H0zM1 1v1h1V1zM5 1v1h1V1zM1 5v1h1V5zM4 4h1v1H4zM6 4h1v1H6zM5 5h1v1H5zM4 6h1v1H4zM6 6h1v1H6zM3 1h1v1H3zM3 3h1v1H3z" fill-rule="evenodd"/></svg><span>Scanne et laisse<br>un avis Google</span></div>
+        <div class="tel-btn"><span>10<sup>e</sup> coupe offerte</span></div>
+      </div></div>
+      <span class="num">03</span><h3 class="d">La carte de fidélité</h3>
+      <p>Ses clients reviennent, et laissent un avis. Plus de chiffre d’affaires pour lui.</p>
+    </article>
+  </div>
+  <p class="note-m rv">Maquettes de démonstration d’un commerce fictif, comme celles que tu crées dans la formation.</p>
+  <div class="centre rv" style="margin-top:40px"><a class="btn" href="#formulaire">Accéder dès maintenant <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+</div>
+</section>
+
+<!-- LE PROGRAMME : les 20 modules -->
 <section id="programme">
 <div class="w">
   <div class="centre">
     <div class="sur rv">Le programme</div>
-    <h2 class="d rv">De zéro à <span class="i">ton premier site vendu.</span></h2>
-    <p class="todo rv">[À VALIDER avec Tobias : étapes regroupées à partir de ses 20 modules]</p>
+    <h2 class="d rv">20 modules. De ton offre <span class="i">à ton premier encaissement.</span></h2>
+    <p class="chapo rv">Des vidéos courtes, dans l’ordre. À la fin de chacune, une action à faire tout de suite.</p>
   </div>
-  <div class="cartes jours">
-    <article class="carte rv"><span class="num">Étape 1</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2z"/><path d="M8 7h8M8 11h6"/></svg></div>
-      <h3 class="d">Ton offre et le bon mindset</h3><p>Ce que tu vends aux commerces, et pourquoi ils ont besoin de toi.</p></article>
-    <article class="carte rv"><span class="num">Étape 2</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2.5"/><path d="M3 9h18M8 21h8M12 18v3"/></svg></div>
-      <h3 class="d">Ton organisation et ta niche</h3><p>Ta semaine type, et le type de commerce que tu vises en premier.</p></article>
-    <article class="carte rv"><span class="num">Étape 3</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18h2"/></svg></div>
-      <h3 class="d">Tes 3 offres et ton prix</h3><p>Vitrine, réservation, fidélité&nbsp;: entre 300 et 600&nbsp;€ par projet.</p></article>
-    <article class="carte rv"><span class="num">Étape 4</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div>
-      <h3 class="d">Ta démo et ton image pro</h3><p>Ta maquette avec les prompts fournis, ton portfolio, ton Instagram.</p></article>
-    <article class="carte rv"><span class="num">Étape 5</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div>
-      <h3 class="d">Trouver et contacter les commerces</h3><p>Ta liste de prospects, le porte-à-porte, l’appel, le message, l’e-mail.</p></article>
-    <article class="carte rv"><span class="num">Étape 6</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 6.5c0-1.9-2.2-3-5-3s-5 1.1-5 3.2 2.2 3 5 3.3 5 1.3 5 3.5-2.2 3.5-5 3.5-5-1.200-5-3.2"/></svg></div>
-      <h3 class="d">Le rendez-vous de vente</h3><p>Montrer ta démo, répondre aux objections, conclure et relancer.</p></article>
-    <article class="carte rv"><span class="num">Étape 7</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg></div>
-      <h3 class="d">Livrer et faire durer</h3><p>La relation client, la maintenance mensuelle, la suite.</p></article>
-    <article class="carte bonus rv"><span class="num">En plus</span><div class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 14.4c1.9.8 3 2.9 3 5.6"/></svg></div>
-      <h3 class="d">Le Discord et les lives</h3><p>Tu poses tes questions et tu avances avec les autres.</p></article>
+  <div class="parties">
+    <article class="partie rv"><header><span class="num">Partie 1</span><h3 class="d">Poser les bases</h3><em>8 modules</em></header><ol><li><b>01</b>Ton offre : sites et applis pour les commerces</li><li><b>02</b>Le mindset qu’il faut avoir</li><li><b>03</b>Pourquoi les commerces ont besoin de toi</li><li><b>04</b>Ton organisation de la semaine</li><li><b>05</b>Choisir ta niche locale</li><li><b>06</b>Tes 3 offres simples</li><li><b>07</b>Fixer ton prix</li><li><b>08</b>Ton image pro</li></ol></article>
+    <article class="partie rv"><header><span class="num">Partie 2</span><h3 class="d">Trouver tes clients</h3><em>5 modules</em></header><ol><li><b>09</b>Ta liste de prospects</li><li><b>10</b>La technique de la démo</li><li><b>11</b>Le porte-à-porte</li><li><b>12</b>L’appel, le message et l’e-mail</li><li><b>13</b>Les réseaux et le bouche-à-oreille</li></ol></article>
+    <article class="partie rv"><header><span class="num">Partie 3</span><h3 class="d">Vendre et encaisser</h3><em>4 modules</em></header><ol><li><b>14</b>Le rendez-vous de vente</li><li><b>15</b>Répondre aux objections</li><li><b>16</b>Conclure et encaisser</li><li><b>17</b>Les relances</li></ol></article>
+    <article class="partie rv"><header><span class="num">Partie 4</span><h3 class="d">Faire durer</h3><em>3 modules</em></header><ol><li><b>18</b>La relation client</li><li><b>19</b>Le revenu récurrent</li><li><b>20</b>Passer au niveau supérieur</li></ol></article>
+    <div class="plus rv"><span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><b>En plus : le Discord et les lives</b><span>Tu poses tes questions et tu avances avec les autres.</span></div></div>
   </div>
-  <div class="centre rv" style="margin-top:48px"><a class="btn" href="#formulaire">Accéder dès maintenant <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  <div class="centre rv" style="margin-top:44px"><a class="btn" href="#formulaire">Accéder dès maintenant <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 </div>
 </section>
 
@@ -174,15 +217,38 @@
 </div>
 </section>
 
+<!-- AUCUN PIÈGE : pourquoi la formation est offerte -->
+<section id="gratuit">
+<div class="w">
+  <div class="piege rv">
+    <div>
+      <div class="sur">Aucun piège</div>
+      <h2 class="d">Pourquoi la formation <span class="i">est offerte&nbsp;?</span></h2>
+      <p class="chapo">Tes sites ont besoin d’une IA pour être créés et mis en ligne, et NoFace IA Academy est partenaire de cette IA&nbsp;: c’est ce partenariat qui finance ta formation. Ton seul coût, c’est l’abonnement à l’IA, moins de 50&nbsp;€ par mois.</p>
+      <div style="margin-top:28px"><a class="btn" href="#formulaire">Accéder dès maintenant <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="circuit">
+      <div><b>1</b><span>Tu suis la formation et tu crées tes sites<small>Vidéos, prompts et accompagnement</small></span></div>
+      <div><b>2</b><span>L’IA crée et met en ligne tes sites<small>C’est le seul abonnement que tu paies</small></span></div>
+      <div><b>3</b><span>NoFace IA Academy est rémunérée par le partenaire<small>Voilà pourquoi la formation ne te coûte rien</small></span></div>
+    </div>
+  </div>
+</div>
+</section>
+
 <!-- QUI EST TOBIAS -->
 <section id="tobias">
 <div class="w deux">
-  <figure class="portrait rv" id="photo"><div class="vide"><span class="todo">[À FOURNIR : une photo de Tobias, verticale]</span></div></figure>
+  <figure class="portrait rv" id="photo"><div class="vide"></div></figure>
   <div>
     <div class="sur rv">Qui suis-je</div>
     <h2 class="d rv">Qui est <span class="i" data-nom>Tobias</span></h2>
     <p class="chapo rv">Ça fait plus de 6&nbsp;ans que je suis sur les réseaux, et je vis de mes activités en ligne. L’IA, je m’en sers tous les jours&nbsp;: c’est avec elle que je crée mes sites, et c’est ce que je te montre ici.</p>
-    <p class="todo rv" style="margin-top:14px">[À VALIDER par Tobias : ce texte reprend la présentation de son site actuel]</p>
+    <ul class="preuves rv">
+      <li><b>+6 ans</b>sur les réseaux et le business en ligne</li>
+      <li><b>20</b>modules tournés pour te montrer sa méthode</li>
+      <li><b>IA</b>Son outil de tous les jours pour créer des sites et des apps</li>
+    </ul>
     <div class="rv" style="margin-top:32px"><a class="btn" href="#formulaire">Accéder dès maintenant <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </div>
