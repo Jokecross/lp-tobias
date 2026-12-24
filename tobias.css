@@ -443,7 +443,7 @@ body.m section{padding:80px 0}
    ===================================================================== */
 /* Ce qui est posé sur le violet s'écrit en #FFFFFF. */
 .carte.bonus .num,.carte.bonus h3{color:var(--sombre)}
-.carte.bonus p{color:rgba(5,46,20,.82)}
+.carte.bonus p{color:rgba(255,255,255,.86)}
 .carte.bonus .ico{color:var(--bleu);background:var(--sombre)}
 .finale{background:var(--bleu);color:rgba(5,46,20,.82)}
 .finale .sur{background:rgba(5,46,20,.12);color:var(--sombre)}
